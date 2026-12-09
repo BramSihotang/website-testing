@@ -26,7 +26,7 @@ function applyTheme(theme) {
 
   toggle.setAttribute("aria-pressed", String(isDark));
   icon.textContent = isDark ? "☀️" : "🌙";
-  label.textContent = isDark ? "Light mode" : "Dark mode";
+  label.textContent = isDark ? "Standard Mode" : "Zen Mode";
 }
 
 
